@@ -36,7 +36,7 @@
     "vite": "^8.3.8"
   },
   "overrides": {
-    "minimatch": "^11.0.8",
+    "minimatch": "^11.0.10",
     "i18next-http-backend": "^4.0.10"
   }
 }
